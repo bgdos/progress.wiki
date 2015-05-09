@@ -12,43 +12,44 @@
                     <iframe src="http://workshop.rs/2012/12/animated-progress-bar-in-4-lines-of-jquery/"></iframe>
                     <p>2.- Now lets get started, first of all the HTML, I just made a table to add multiple progress bars...</p>
 ```javascript
-          <table  class="prod-status" onload="progress()">
-               <thead>
-           <tr>
-              <th>Progress</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><div id="progress"><div></div></div>
-            </td>
-          </tr>
-      <tr>
-        <td><div id="progress"><div></div></div>
-        </td>
-      </tr>
-      <tr>
-        <td><div id="progress"><div></div></div>
-        </td>
-      </tr>
-      <tr>
-        <td><div id="progress"><div></div></div>
-        </td>
-      </tr>
-      <tr>
-        <td><div id="progress"><div></div></div>
-        </td>
-      </tr>
-      <tr>
-        <td><div id="progress"><div></div></div>
-        </td>
-      </tr>
-      <tr>
-        <td><div id="progress"><div></div></div>
-        </td>
-      </tr>
-             </tbody>
-             </table>```
+<table  class="prod-status" onload="progress()">
+      <thead>
+        <tr>
+        <th>Progress</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><div id="progress"><div></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><div id="progress"><div></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><div id="progress"><div></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><div id="progress"><div></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><div id="progress"><div></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><div id="progress"><div></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><div id="progress"><div></div></div>
+          </td>
+        </tr>
+     </tbody>
+    </table>
+```
 
 <p>3.- Now the css, I made 4 styles to change the progress bar color accoding to its value:
                         <ol>
