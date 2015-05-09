@@ -10,7 +10,7 @@
                 <article>
                     <p>1.- What we have here is a modified version of IVAN LAZAREVIC, you can access the original source <a href="http://workshop.rs/2012/12/animated-progress-bar-in-4-lines-of-jquery/">here. </a> I just take the first part (html structure and css for the div), and modified the JS part.</p>
                     <iframe src="http://workshop.rs/2012/12/animated-progress-bar-in-4-lines-of-jquery/"></iframe>
-                    <p>2.- Now lets get started, first of all the HTML, I just made a table to add multiple progress bars...</p>`HTML
+                    <p>2.- Now lets get started, first of all the HTML, I just made a table to add multiple progress bars...</p>`html
           <table  class="prod-status" onload="progress()">
                <thead>
            <tr>
