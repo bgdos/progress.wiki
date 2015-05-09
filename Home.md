@@ -47,8 +47,8 @@
         </td>
       </tr>
    </tbody>
-</table>
-```
+</table>`
+
                     <p>3.- Now the css, I made 4 styles to change the progress bar color accoding to its value:
                         <ol>
                             <li>0 to 25. <span class="red">Red color</span></li>
