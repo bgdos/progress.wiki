@@ -167,11 +167,12 @@ function progressBar(percent, $element) {
 	progress.animate({ width: percent + '%' }, 500).html(percent + "%&nbsp;");
 }
 ```
+
 <p>6.- The final result...</p>
-                    <iframe class="demo" src="http://bgdos.github.io/progress/demo-1.html"></iframe>
-                    <p>7.- With a image instead of the bg color</p>
-                    <iframe class="demo2" src="http://bgdos.github.io/progress/demo-2.html"></iframe>
-                </article>
+<iframe class="demo" src="http://bgdos.github.io/progress/demo-1.html"></iframe>
+ <p>7.- With a image instead of the bg color</p>
+<iframe class="demo2" src="http://bgdos.github.io/progress/demo-2.html"></iframe>
+</article>
             </div>
             <div class="footer">
                 <h3>Juan Salgado Github repo: </h3><a href="https://github.com/bgdos/progress">Here!</a>
