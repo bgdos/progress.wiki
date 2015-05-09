@@ -4,7 +4,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta charset="UTF-8" />
         <link href="css/style.css" rel="stylesheet">
-        <script src="js/jquery.min.js"></script>
+        <script src="https://github.com/bgdos/progress/blob/master/js/jquery.min.js"></script>
     </head>
     <body>
         <header>
