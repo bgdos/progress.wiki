@@ -132,7 +132,7 @@ to {background-position: 30px 0;}
 	100% {background-position: -100px 0px, 0 0, 0 0}
 }
 ```
-                    <p>5.- Lets work on the JS part.
+<p>5.- Lets work on the JS part.
                         <ol>
                             <li>Lets made an array with the values.</li>
                             <li>We need a cicle to get all the div's with the id 'progress' and a div child</li>
@@ -152,7 +152,7 @@ function progress()
     });
 }
 ```
-                    <p>5.- The progress JS, I modified the original JS to add some criteria so we can add the desire color for the value of our progress bar according to the step # 3</p>
+<p>5.- The progress JS, I modified the original JS to add some criteria so we can add the desire color for the value of our progress bar according to the step # 3</p>
 ```javascript
 function progressBar(percent, $element) {
     var progress =  $element.find('div');
@@ -167,7 +167,7 @@ function progressBar(percent, $element) {
 	progress.animate({ width: percent + '%' }, 500).html(percent + "%&nbsp;");
 }
 ```
-                    <p>6.- The final result...</p>
+<p>6.- The final result...</p>
                     <iframe class="demo" src="http://bgdos.github.io/progress/demo-1.html"></iframe>
                     <p>7.- With a image instead of the bg color</p>
                     <iframe class="demo2" src="http://bgdos.github.io/progress/demo-2.html"></iframe>
