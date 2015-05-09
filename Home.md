@@ -41,7 +41,7 @@
                 </article>
             </div>
             <div class="footer">
-                <h3>Juan Salgado Github repo: </h3><a href="https://github.com/bgdos/progress"><img src="http://www.saadmir.com/github.png"></a>
+                <h3>Juan Salgado Github repo: </h3><a href="https://github.com/bgdos/progress"><img src="http://www.saadmir.com/github.png" syle="height:20px"></a>
             </div>
         </container>
     </body>
