@@ -1,3 +1,10 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta charset="UTF-8" />
+    </head>
+    <body>
+        <container>
             <div>
                 <h2>Multiple Progress bars</h2>
                 <article>
