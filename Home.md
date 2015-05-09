@@ -1,19 +1,3 @@
-<html>
-    <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta charset="UTF-8" />
-        <link href="https://github.com/bgdos/progress/blob/gh-pages/css/style-index.css" rel="stylesheet">
-        <script src="https://github.com/bgdos/progress/blob/master/js/jquery.min.js"></script>
-    </head>
-    <body>
-        <header>
-            <div class="menu"><img src="https://cdn4.iconfinder.com/data/icons/basic-ui-elements/700/06_menu_grid-512.png"></div><a>JS = Juan Salgado_</a>
-        </header>
-        <container>
-            <div>
-                <h1>Welcome to my page!</h1>
-                <article><p>I want to help other people with my creations or improvements.</p><img src="http://assets.webspeaks.in/content/uploads/2015/01/html5_css3_javascript.png"></article>
-            </div>
             <div>
                 <h2>Multiple Progress bars</h2>
                 <article>
